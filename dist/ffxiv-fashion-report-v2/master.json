@@ -1571,6 +1571,21 @@
         },
         {
             "type": "Head",
+            "hint": "Peas And Onions",
+            "items": [
+                {
+                    "name": "Onion Helm"
+                },
+                {
+                    "name": "Peregrine Helm"
+                },
+                {
+                    "name": "Red Onion Helm"
+                }
+            ]
+        },
+        {
+            "type": "Head",
             "hint": "Pocketful O' Pansies",
             "items": [
                 {
@@ -23011,6 +23026,29 @@
                 {
                     "type": "Neck",
                     "hint": "Jewels Of Yellow"
+                }
+            ]
+        },
+        {
+            "week": 461,
+            "date": "2026-11-27",
+            "theme": "THat's One Cool Onion",
+            "slots": [
+                {
+                    "type": "Head",
+                    "hint": "Peas And Onions"
+                },
+                {
+                    "type": "Body",
+                    "hint": "Too Cool"
+                },
+                {
+                    "type": "Hands",
+                    "hint": "The Great Sigmascape"
+                },
+                {
+                    "type": "Legs",
+                    "hint": "Star \"Studded\""
                 }
             ]
         }
