@@ -12206,6 +12206,57 @@
         },
         {
             "type": "Neck",
+            "hint": "Simply Gorgeous",
+            "items": [
+                {
+                    "name": "Classical Choker of Aiming"
+                },
+                {
+                    "name": "Classical Choker of Casting"
+                },
+                {
+                    "name": "Classical Choker of Fending"
+                },
+                {
+                    "name": "Classical Choker of Healing"
+                },
+                {
+                    "name": "Classical Choker of Slaying"
+                },
+                {
+                    "name": "Genji Necklace of Aiming"
+                },
+                {
+                    "name": "Genji Necklace of Casting"
+                },
+                {
+                    "name": "Genji Necklace of Fending"
+                },
+                {
+                    "name": "Genji Necklace of Healing"
+                },
+                {
+                    "name": "Genji Necklace of Slaying"
+                },
+                {
+                    "name": "Genta Necklace of Aiming"
+                },
+                {
+                    "name": "Genta Necklace of Casting"
+                },
+                {
+                    "name": "Genta Necklace of Fending"
+                },
+                {
+                    "name": "Genta Necklace of Healing"
+                },
+                {
+                    "name": "Genta Necklace of Slaying"
+                }
+            ]
+        },
+        {
+            "type": "Neck",
             "hint": "The Creator",
             "items": [
                 {
@@ -12584,16 +12635,103 @@
             "hint": "Simply Gorgeous",
             "items": [
                 {
-                    "name": "Any Black Willow Armillae"
+                    "name": "Augmented Black Willow Armillae Of Aiming"
                 },
                 {
-                    "name": "Any Camphorwood Armillae"
+                    "name": "Augmented Black Willow Armillae Of Fending"
+                },
+                {
+                    "name": "Augmented Black Willow Armillae Of Healing"
+                },
+                {
+                    "name": "Augmented Black Willow Armillae Of Slaying"
+                },
+                {
+                    "name": "Augmented Neo-Ishgardian Wristbands Of Aiming"
+                },
+                {
+                    "name": "Augmented Neo-Ishgardian Wristbands Of Fending"
+                },
+                {
+                    "name": "Augmented Neo-Ishgardian Wristbands Of Healing"
+                },
+                {
+                    "name": "Augmented Neo-Ishgardian Wristbands Of Slaying"
                 },
                 {
                     "name": "Augmented Shire Pankratiast's Bracelets"
                 },
                 {
+                    "name": "Black Willow Armillae Of Aiming"
+                },
+                {
+                    "name": "Black Willow Armillae Of Casting"
+                },
+                {
+                    "name": "Black Willow Armillae Of Fending"
+                },
+                {
+                    "name": "Black Willow Armillae Of Healing"
+                },
+                {
+                    "name": "Black Willow Armillae Of Slaying"
+                },
+                {
+                    "name": "Camphorwood Armillae Of Aiming"
+                },
+                {
+                    "name": "Camphorwood Armillae Of Casting"
+                },
+                {
+                    "name": "Camphorwood Armillae Of Fending"
+                },
+                {
+                    "name": "Camphorwood Armillae Of Healing"
+                },
+                {
+                    "name": "Camphorwood Armillae Of Slaying"
+                },
+                {
+                    "name": "Handking's Armillae"
+                },
+                {
+                    "name": "Ironworks Armillae Of Crafting"
+                },
+                {
+                    "name": "Ironworks Armillae Of Gathering"
+                },
+                {
+                    "name": "Landking's Armillae"
+                },
+                {
+                    "name": "Neo-Ishgardian Wristbands Of Aiming"
+                },
+                {
+                    "name": "Neo-Ishgardian Wristbands Of Casting"
+                },
+                {
+                    "name": "Neo-Ishgardian Wristbands Of Fending"
+                },
+                {
+                    "name": "Neo-Ishgardian Wristbands Of Slaying"
+                },
+                {
                     "name": "Shire Pankratiast's Bracelets"
+                },
+                {
+                    "name": "Voeburtite Armillae Of Aiming"
+                },
+                {
+                    "name": "Voeburtite Armillae Of Casting"
+                },
+                {
+                    "name": "Voeburtite Armillae Of Fending"
+                },
+                {
+                    "name": "Voeburtite Armillae Of Healing"
+                },
+                {
+                    "name": "Voeburtite Armillae Of Slaying"
                 }
             ]
         },
@@ -13169,25 +13307,115 @@
             "hint": "Simply Gorgeous",
             "items": [
                 {
-                    "name": "Any Bonewicca Ring"
-                },
-                {
-                    "name": "Any Eikon Iron Ring"
-                },
-                {
-                    "name": "Any Silvergrace Ring"
-                },
-                {
-                    "name": "Any Skallic Ring"
-                },
-                {
                     "name": "Augmented Shire Pankratiast's Ring"
+                },
+                {
+                    "name": "Bonewicca Ring Of Aiming"
+                },
+                {
+                    "name": "Bonewicca Ring Of Casting"
+                },
+                {
+                    "name": "Bonewicca Ring Of Fending"
+                },
+                {
+                    "name": "Bonewicca Ring Of Healing"
+                },
+                {
+                    "name": "Bonewicca Ring Of Slaying"
+                },
+                {
+                    "name": "Chrysolite Ring Of Aiming"
+                },
+                {
+                    "name": "Chrysolite Ring Of Casting"
+                },
+                {
+                    "name": "Chrysolite Ring Of Fending"
+                },
+                {
+                    "name": "Chrysolite Ring Of Healing"
+                },
+                {
+                    "name": "Chrysolite Ring Of Slaying"
+                },
+                {
+                    "name": "Eikon Iron Ring Of Aiming"
+                },
+                {
+                    "name": "Eikon Iron Ring Of Casting"
+                },
+                {
+                    "name": "Eikon Iron Ring Of Fending"
+                },
+                {
+                    "name": "Eikon Iron Ring Of Healing"
+                },
+                {
+                    "name": "Eikon Iron Ring Of Slaying"
                 },
                 {
                     "name": "Eternity Ring"
                 },
                 {
+                    "name": "Opal Ring Of Aiming"
+                },
+                {
+                    "name": "Opal Ring Of Casting"
+                },
+                {
+                    "name": "Opal Ring Of Fending"
+                },
+                {
+                    "name": "Opal Ring Of Slaying"
+                },
+                {
                     "name": "Shire Pankratiast's Ring"
+                },
+                {
+                    "name": "Silvergrace Ring Of Aiming"
+                },
+                {
+                    "name": "Silvergrace Ring Of Casting"
+                },
+                {
+                    "name": "Silvergrace Ring Of Fending"
+                },
+                {
+                    "name": "Silvergrace Ring Of Healing"
+                },
+                {
+                    "name": "Silvergrace Ring Of Slaying"
+                },
+                {
+                    "name": "Skallic Ring Of Aiming"
+                },
+                {
+                    "name": "Skallic Ring Of Casting"
+                },
+                {
+                    "name": "Skallic Ring Of Fending"
+                },
+                {
+                    "name": "Skallic Ring Of Healing"
+                },
+                {
+                    "name": "Skallic Ring Of Slaying"
+                },
+                {
+                    "name": "Triplite Ring Of Aiming"
+                },
+                {
+                    "name": "Triplite Ring Of Casting"
+                },
+                {
+                    "name": "Triplite Ring Of Fending"
+                },
+                {
+                    "name": "Triplite Ring Of Healing"
+                },
+                {
+                    "name": "Triplite Ring Of Slaying"
                 }
             ]
         },
@@ -23032,7 +23260,7 @@
         {
             "week": 461,
             "date": "2026-11-27",
-            "theme": "THat's One Cool Onion",
+            "theme": "That's One Cool Onion",
             "slots": [
                 {
                     "type": "Head",
@@ -23049,6 +23277,29 @@
                 {
                     "type": "Legs",
                     "hint": "Star \"Studded\""
+                }
+            ]
+        },
+        {
+            "week": 462,
+            "date": "2026-12-04",
+            "theme": "Freezing Rituals",
+            "slots": [
+                {
+                    "type": "Head",
+                    "hint": "Allagan Attack"
+                },
+                {
+                    "type": "Body",
+                    "hint": "Imperial Couture"
+                },
+                {
+                    "type": "Feet",
+                    "hint": "Fur And Fluff"
+                },
+                {
+                    "type": "Neck",
+                    "hint": "Simply Gorgeous"
                 }
             ]
         }
