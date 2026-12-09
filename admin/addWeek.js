@@ -3,13 +3,12 @@
 // Example:  node addweek "Theme" head "hint" body "hint" legs "hint" feet "hint"
 
 // If the theme or a hint has a space or comma, wrap it in quotes.
-// WARNING: CASE MATTERS WITH HINTS.  The slot type does not matter, but the hints must be entered exactly how you want them saved.
 // If a hint has quotes, use double ', if a hint has an apostrophe, use a single ':
 //   head "Tip o' the Arhat"
 //   legs "''Ala'' Carte"
 
 // Full Example:
-//   node addweek "Painting Light" head "Chapeau du Choice" body "Doublet The Fun" legs "Smallfolk" feet "Tip o' The Arhat"
+//   node addweek "Painting Light" head "Chapeau du Choice" body "Doublet the Fun" legs "Smallfolk" feet "Tip o' the Arhat"
 
 const fs = require('fs');
 const MASTER_FILE = '../public/master.json';

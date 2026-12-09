@@ -10,7 +10,7 @@
 // Note that if a slot already exists with the specified hint, the items will be merged.
 
 // Full Example:
-//   node addslot head "A Knight For Helms" "Helm Of The Divine War" "Titanium Helm Of Fending"
+//   node addslot head "A Knight for Helms" "Helm of the Divine War" "Titanium Helm of Fending"
 
 const fs = require('fs');
 const MASTER_FILE = '../public/master.json';

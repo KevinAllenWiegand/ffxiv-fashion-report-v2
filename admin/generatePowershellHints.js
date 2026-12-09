@@ -23,5 +23,6 @@ hintsMap.forEach((hints, type) => {
         return xName.localeCompare(yName);
     });
 
-    fs.writeFileSync(`powershell-hints-${type.toLowerCase()}.txt`, hints.join('\n'));
+    const exportedHints = hints.map(hint => hint.replace(/"/g, "''"));
+    fs.writeFileSync(`powershell-hints-${type.toLowerCase()}.txt`, exportedHints.join('\n'));
 });

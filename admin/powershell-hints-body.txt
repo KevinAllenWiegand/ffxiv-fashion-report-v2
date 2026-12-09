@@ -1,6 +1,6 @@
 A Pirate's Life
 A Sailor's Life
-A Spot Of Sport
+A Spot of Sport
 Acton Globally
 Acton Locally
 Adventure First Worn
@@ -13,18 +13,18 @@ Bloodsands
 Bonewicca Bow Wow
 Bookworm
 Born Bliaud
-Brain Over Brawn
+Brain over Brawn
 Cascade
 Casual Days
 Chimerican Woman
 Cid Approved
 Coiled Finally
-Cooking Up A Storm
+Cooking up a Storm
 Crystarium Couture
 Dalmascan Chic
 Do Rats Fly
-Doublet The Fun
-Drapes Of Wrath
+Doublet the Fun
+Drapes of Wrath
 Dueling Duelist
 Fashion Bandit
 Fashionably Late Allagan
@@ -35,7 +35,7 @@ Going Garo
 Guardian's Garb
 High Allagan
 Hingan Nights
-I Believe In Magic
+I Believe in Magic
 Imperial Couture
 In Sheep's Clothing
 In Tunic
@@ -43,25 +43,25 @@ Ivalice Accoutrements
 Jerkin Boys
 Leaping Leopards
 Love & Peace
-Mantle Of Mod
+Mantle of Mod
 Monster Hunt
 Motley Crew
 Near Eastern Nights
-NieR And Far
+NieR and Far
 Noblesse Oblige
 Noir
 Omega Ornamentation
-On The Plate
+On the Plate
 Packing
 Primal Revival
-Quick To The Poncho
-Ready For Rain
+Quick to the Poncho
+Ready for Rain
 Rest & Relaxation
 Restoration Regalia
 Revolutionary
 Riding High
 Ritual Wrap
-Robed In Resistance
+Robed in Resistance
 Ronkan Robes
 Ryumyaku
 Sailor's Life
@@ -70,17 +70,17 @@ Shivering Timbers
 Simple Is Best
 Simply Saucer
 Skalla Back
-Skirts Of A Feather
+Skirts of a Feather
 Sleepover Style
 Smallfolk
-Son Of A Gun
+Son of a Gun
 Summer Breeze
 The Conqueror
 The Great Sigmascape
 The Outlaw
-The Tale Of Genji
+The Tale of Genji
 The Wild Side
-Tipping The Scales
+Tipping the Scales
 To Adventure
 Too Cool
 Traveling Dawn
@@ -88,10 +88,10 @@ Traveling Light
 True Linen
 Turn-Coatee
 Under-Armor
-Up A Long Sleeve
+Up a Long Sleeve
 Vagabond
 Weird Science
 Well-Suited
 Who Needs Sleeves
 Winter Wonderland
-You're So Whisperfine
+You're so Whisperfine
