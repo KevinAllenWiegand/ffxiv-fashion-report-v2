@@ -23302,6 +23302,29 @@
                     "hint": "Simply Gorgeous"
                 }
             ]
+        },
+        {
+            "week": 463,
+            "date": "2026-12-11",
+            "theme": "Sightseer of Erstwhile Civilizations",
+            "slots": [
+                {
+                    "type": "Head",
+                    "hint": "Ronkan Robes"
+                },
+                {
+                    "type": "Hands",
+                    "hint": "Simply Saucer"
+                },
+                {
+                    "type": "Feet",
+                    "hint": "The Great Sigmascape"
+                },
+                {
+                    "type": "Ring",
+                    "hint": "Coiled Secondly"
+                }
+            ]
         }
     ]
 }
