@@ -23325,6 +23325,29 @@
                     "hint": "Coiled Secondly"
                 }
             ]
+        },
+        {
+            "week": 464,
+            "date": "2026-12-18",
+            "theme": "Majestic Jester",
+            "slots": [
+                {
+                    "type": "Head",
+                    "hint": "Royal"
+                },
+                {
+                    "type": "Body",
+                    "hint": "Born Bliaud"
+                },
+                {
+                    "type": "Hands",
+                    "hint": "Motley Crew"
+                },
+                {
+                    "type": "Legs",
+                    "hint": "The Tale of Genji"
+                }
+            ]
         }
     ]
 }
